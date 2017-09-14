@@ -2,4 +2,4 @@
 
 Bienvenue sur le mode d'emploi d'utilisation du GitHub commun.
 
-Pour commencer : [[Créer un compte GitHub]]
+[Comment créer un compte GitHub](home)
