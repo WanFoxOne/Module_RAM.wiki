@@ -1,4 +1,4 @@
-[[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](home)
+[[[https://eadar.fr/medias/img/logo_002.png|alt="Logo"|height=210px|width=210px]]](home)
 
 Data-Driven Documents
 ===============
