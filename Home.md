@@ -1,6 +1,6 @@
 # I2M - Module RAM - Mode d'emploi
 
-Bienvenue sur le mode d'emploi d'utilisation du GitHub commun.
+Bienvenue sur le WiKi d'utilisation du GitHub commun.
 
 Pour accéder à la plateforme commune, suivez ces liens **dans l'ordre** !
 
