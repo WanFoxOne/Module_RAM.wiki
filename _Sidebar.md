@@ -5,3 +5,4 @@ Raccourcis
 
 - [Accueil](home)
 - [[Créer un compte GitHub]]
+- [[Règlements]]
