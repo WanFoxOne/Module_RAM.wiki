@@ -8,7 +8,7 @@ Afin d'effectuer des modifications dans les différents répertoires, il est né
 
 Je ferais en sorte que votre autorisation soit pris en charge dans les 24h ! _(Mais gardez à l'esprit que je suis humain...)_
 
-`Lorsque celle-ci sera effective, je ferais en sorte de vous renvoyer un mail de confirmation`
+`Lorsque celle-ci sera effective, je ferais en sorte de vous renvoyer un mail de confirmation (suivant l'humeur... :P`
 
 ***
 
