@@ -12,4 +12,4 @@ Je ferais en sorte que votre autorisation soit pris en charge dans les 24h ! _(M
 
 ***
 
-Avant d'effectuer **la moindre modification**, renseignez vous auprès du règlement d'édition disponible ici
+Avant d'effectuer **la moindre modification**, renseignez vous auprès du règlement d'édition [disponible ici](Règlements)
