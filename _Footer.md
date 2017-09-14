@@ -1,0 +1,1 @@
+En cliquant sur le logo **Octocat** (logo en forme de chat) dans le coin supérieur gauche de l’écran, vous accéderez à votre tableau de bord. **Vous êtes maintenant prêt à utiliser GitHub**.
