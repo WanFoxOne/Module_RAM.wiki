@@ -1,4 +1,4 @@
-## Vous avez repérer une erreur ? Vous souhaitez ajouter du contenu ?
+## Vous avez repéré une erreur ? Vous souhaitez ajouter du contenu ?
 
 [[https://pics.onsizzle.com/good-very-good-13888044.png|alt="Logo"|height=100px]]
 
