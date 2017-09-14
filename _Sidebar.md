@@ -3,5 +3,5 @@
 Raccourcis
 ===============
 
-- [[Home]]
+- [Accueil](home)
 - [[Créer un compte GitHub]]
