@@ -6,6 +6,8 @@ Pour accéder à la plateforme commune, suivez ces liens **dans l'ordre** !
 
 [Comment créer un compte GitHub](Créer-un-compte-GitHub)
 
+[Comment participer](Modifier-les-documents-disponibles)
+
 [Règlements d'utilisation et d'édition](Règlements)
 
 Et... c'est tout !
