@@ -5,7 +5,8 @@
 Allez tout simplement sur <https://github.com>
 * Choisissez un nom d’utilisateur qui est libre (bon courage...)
 * Saisissez une adresse électronique et un mot de passe **SOLIDE et UNIQUE**
-* Cliquez sur le bouton vert _Sign up for GitHub_ (S’inscrire sur GitHub).
+* Cliquez sur le bouton vert _Sign up for GitHub_ (S’inscrire sur GitHub)
+
 
 ![Image du formulaire](https://git-scm.com/book/en/v2/images/signup.png)
 
