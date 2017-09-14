@@ -1,3 +1,5 @@
-# Welcome to the Module_RAM wiki!
+# I2M - Module RAM - Mode d'emploi
 
-En cours d'édition...
+Bienvenue sur le mode d'emploi d'utilisation du GitHub commun.
+
+Créer un compte GitHub
